@@ -43,9 +43,12 @@ My research focuses on developing autonomous AI agents that can perceive, reason
 
 # 📝 Publications 
 
+- <b>VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents</b><br>
+&#x200B;<span style="color:darkblue">**Kangsan Kim**</span>, Bhagyashree Puranik, Rohit Gupta, Jayakrishnan Unnikrishnan
+
 - <b>Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay</b><br>
 [[paper]](https://arxiv.org/abs/2610.27954) [[code]](https://github.com/BangProx/ReTRACE) <br>
-&#x200B;Byeonghun Bang, Sangwoo Park, Jinheon Baek, <span style="color:darkblue">**Kangsan Kim**</span>, Youngwan Lee, Sung Ju Hwang <br>
+&#x200B;Byeonghun Bang\*, Sangwoo Park\*, Jinheon Baek, <span style="color:darkblue">**Kangsan Kim**</span>, Youngwan Lee, Sung Ju Hwang <br>
 Preprint 2026
 
 - <b>Seeing, Maintaining, and Learning: The Evolution of Multimodal Agent Memory</b><br>
