@@ -43,8 +43,18 @@ My research focuses on developing autonomous AI agents that can perceive, reason
 
 # 📝 Publications 
 
+- <b>Lost in Recovery: Demystifying Recovery Behavior of Computer-Use Agents via Goal-Oriented Action Replay</b><br>
+[[paper]](https://arxiv.org/abs/2610.27954) [[code]](https://github.com/BangProx/ReTRACE) <br>
+&#x200B;Byeonghun Bang, Sangwoo Park, Jinheon Baek, <span style="color:darkblue">**Kangsan Kim**</span>, Youngwan Lee, Sung Ju Hwang <br>
+Preprint 2026
+
+- <b>Seeing, Maintaining, and Learning: The Evolution of Multimodal Agent Memory</b><br>
+[[project page]](https://seeing-maintaining-learning.github.io/) [[paper]](https://arxiv.org/abs/2610.19366) [[code]](https://github.com/Seeing-Maintaining-Learning/multimodal-agent-memory-evolution) <br>
+&#x200B;…, <span style="color:darkblue">**Kangsan Kim**</span>, … <br>
+Preprint 2026
+
 - <b>Agent Memory Distillation: Empowering Small LLM Agents with Hierarchical Teacher Memory</b><br>
-[[project page]](https://agent-memory-distillation.github.io/#) [[paper]](https://arxiv.org/abs/2608.07169) [[code]](https://github.com/taeilkim2465/agentic_memory_distillation/tree/main) <br>
+[[project page]](https://agent-memory-distillation.github.io/#) [[paper]](https://arxiv.org/abs/2608.07169) [[proceedings]](https://aclanthology.org/2026.findings-emnlp.2407/) [[code]](https://github.com/taeilkim2465/agentic_memory_distillation/tree/main) <br>
 &#x200B;Taeil Kim\*, <span style="color:darkblue">**Kangsan Kim\***</span>, Sung Ju Hwang<br>
 EMNLP Findings 2026
 
@@ -54,14 +64,14 @@ EMNLP Findings 2026
 Preprint 2026
 
 - <b>It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs</b><br>
-[[paper]](https://arxiv.org/abs/2605.20258) [[code]](https://github.com/sw-programmer/SelfCI) <br>
-&#x200B;Sangwoo Park\*, Woongyeong Yeo\*, Seanie Lee, Yumin Choi, Hyomin Lee, <span style="color:darkblue">**Kangsan Kim**</span>, Jinheon Baek†, Seong Joon Oh†, Sung Ju Hwang† <br>
-Preprint 2026
+[[paper]](https://arxiv.org/abs/2605.20258) [[NeurIPS]](https://neurips.cc/virtual/2026/poster/149725) [[code]](https://github.com/sw-programmer/SelfCI) <br>
+&#x200B;Sangwoo Park\*, Woongyeong Yeo\*, Yumin Choi, Hyomin Lee, <span style="color:darkblue">**Kangsan Kim**</span>, Seanie Lee, Jinheon Baek†, Seong Joon Oh†, Sung Ju Hwang† <br>
+NeurIPS 2026
 
 - <b>Memory Transfer Learning: How Memories are Transferred Across Domains in Coding Agents</b><br>
-[[project page]](https://memorytransfer.github.io/) [[paper]](https://arxiv.org/abs/2604.14004) [[code]](https://github.com/KangsanKim07/MemoryTransferLearning) <br>
+[[project page]](https://memorytransfer.github.io/) [[paper]](https://arxiv.org/abs/2604.14004) [[proceedings]](https://aclanthology.org/2026.emnlp-main.2666/) [[code]](https://github.com/KangsanKim07/MemoryTransferLearning) <br>
 &#x200B;<span style="color:darkblue">**Kangsan Kim**</span>, Minki Kang, Taeil Kim, Yanlai Yang, Mengye Ren†, Sung Ju Hwang† <br>
-EMNLP 2026 
+EMNLP 2026 Main
 
 - <b>MA-EgoQA: Question Answering over Egocentric Videos from Multiple Embodied Agents</b><br>
 [[project page]](https://ma-egoqa.github.io/) [[paper]](https://arxiv.org/abs/2603.09827) [[code]](https://github.com/KangsanKim07/MA-EgoQA) <br>
@@ -79,12 +89,12 @@ CVPR 2026 <span style="color:darkred">**Highlight**</span>
 CVPR Findings 2026
 
 - <b>UniversalRAG: Retrieval-Augmented Generation over Corpora of Diverse Modalities and Granularities</b> <br>
-[[project page]](https://universalrag.github.io/) [[paper]](https://arxiv.org/abs/2504.20734) [[code]](https://github.com/wgcyeo/UniversalRAG) <br>
+[[project page]](https://universalrag.github.io/) [[paper]](https://arxiv.org/abs/2504.20734) [[proceedings]](https://aclanthology.org/2026.acl-long.177/) [[code]](https://github.com/wgcyeo/UniversalRAG) <br>
 &#x200B;Woongyeong Yeo\*, <span style="color:darkblue">**Kangsan Kim\***</span>, Soyeong Jeong, Jinheon Baek†, Sung Ju Hwang† <br>
 ACL 2026 <span style="color:darkred">**Oral**</span>
 
 - <b>VideoRAG: Retrieval-Augmented Generation over Video Corpus</b> <br>
-[[paper]](https://arxiv.org/abs/2501.05874) [[poster]](assets/poster/VideoRAG.pdf) [[code]](https://github.com/starsuzi/VideoRAG) <br>
+[[paper]](https://arxiv.org/abs/2501.05874) [[proceedings]](https://aclanthology.org/2025.findings-acl.1096/) [[poster]](assets/poster/VideoRAG.pdf) [[code]](https://github.com/starsuzi/VideoRAG) <br>
 &#x200B;Soyeong Jeong\*, <span style="color:darkblue">**Kangsan Kim\***</span>, Jinheon Baek\*, Sung Ju Hwang <br>
 ACL Findings 2025
 
