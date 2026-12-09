@@ -141,4 +141,4 @@ Built and improved end-to-end Korean-English speech translation model at PAPAGO.
 *2025.09*, NYU Global AI Frontier Lab, Brooklyn, NY, USA
 
 # 💯 Academic Service
-- Reviewer of ARR 2026, ICML 2026 (Silver Reviewer), NeurIPS 2026, and AAAI 2027
+- Reviewer of ARR 2026, ICML 2026 (Silver Reviewer), NeurIPS 2026, AAAI 2027, ICLR 2027, and CVPR 2027
