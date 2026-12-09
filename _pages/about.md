@@ -50,7 +50,7 @@ Preprint 2026
 
 - <b>Seeing, Maintaining, and Learning: The Evolution of Multimodal Agent Memory</b><br>
 [[project page]](https://seeing-maintaining-learning.github.io/) [[paper]](https://arxiv.org/abs/2610.19366) [[code]](https://github.com/Seeing-Maintaining-Learning/multimodal-agent-memory-evolution) <br>
-&#x200B;…, <span style="color:darkblue">**Kangsan Kim**</span>, … <br>
+&#x200B;Minghao Guo, …, <span style="color:darkblue">**Kangsan Kim**</span>, … <br>
 Preprint 2026
 
 - <b>Agent Memory Distillation: Empowering Small LLM Agents with Hierarchical Teacher Memory</b><br>
