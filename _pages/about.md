@@ -22,7 +22,7 @@ redirect_from:
 
 ---
 
-I am a Ph.D. student at the Graduate School of AI at KAIST ([MLAI lab](https://www.mlai-kaist.com)), fortunate to be advised by Prof. [Sung Ju Hwang](http://www.sungjuhwang.com). I am currently working as an Applied Scientist Intern at Amazon, mentored by [Jayakrishnan Unnikrishnan](https://www.linkedin.com/in/jayakrishnan-unnikrishnan-86b14162) and [Bhagyashree Puranik](https://www.linkedin.com/in/bhagyashree-puranik-1b1279a1). I have also been a visiting scholar at New York University, where I collaborated with Prof. [Mengye Ren](https://mengyeren.com/).  
+I am a Ph.D. student at the Graduate School of AI at KAIST ([MLAI lab](https://www.mlai-kaist.com)), fortunate to be advised by Prof. [Sung Ju Hwang](http://www.sungjuhwang.com). I was an Applied Scientist Intern at Amazon, mentored by [Jayakrishnan Unnikrishnan](https://www.linkedin.com/in/jayakrishnan-unnikrishnan-86b14162) and [Bhagyashree Puranik](https://www.linkedin.com/in/bhagyashree-puranik-1b1279a1). I have also been a visiting scholar at New York University, where I collaborated with Prof. [Mengye Ren](https://mengyeren.com/).
 
 My research focuses on developing autonomous AI agents that can perceive, reason, and act in the real world, spanning coding, computer use, and embodied agents. I have previously worked on building memory in these agents that accumulates from past experience, enabling self-evolution, as well as retrieving knowledge from heterogeneous multimodal sources. Recently, I have also been interested in training agents through reinforcement learning to optimize behavior for specific tasks and objectives.
 
@@ -56,7 +56,7 @@ Preprint 2026
 - <b>Agent Memory Distillation: Empowering Small LLM Agents with Hierarchical Teacher Memory</b><br>
 [[project page]](https://agent-memory-distillation.github.io/#) [[paper]](https://arxiv.org/abs/2608.07169) [[proceedings]](https://aclanthology.org/2026.findings-emnlp.2407/) [[code]](https://github.com/taeilkim2465/agentic_memory_distillation/tree/main) <br>
 &#x200B;Taeil Kim\*, <span style="color:darkblue">**Kangsan Kim\***</span>, Sung Ju Hwang<br>
-EMNLP Findings 2026
+<span style="color:#475569">EMNLP Findings 2026</span>
 
 - <b>Learn from Weaknesses: Automated Domain Specialization for Small Computer-Use Agents</b><br>
 [[project page]](https://learnweak.github.io/) [[paper]](https://arxiv.org/abs/2605.28775) [[code]](https://github.com/sujiikim/LearnWeak) <br>
@@ -66,12 +66,12 @@ Preprint 2026
 - <b>It Takes Two: Complementary Self-Distillation for Contextual Integrity in LLMs</b><br>
 [[paper]](https://arxiv.org/abs/2605.20258) [[NeurIPS]](https://neurips.cc/virtual/2026/poster/149725) [[code]](https://github.com/sw-programmer/SelfCI) <br>
 &#x200B;Sangwoo Park\*, Woongyeong Yeo\*, Yumin Choi, Hyomin Lee, <span style="color:darkblue">**Kangsan Kim**</span>, Seanie Lee, Jinheon Baek†, Seong Joon Oh†, Sung Ju Hwang† <br>
-NeurIPS 2026
+<span style="color:#475569">NeurIPS 2026</span>
 
 - <b>Memory Transfer Learning: How Memories are Transferred Across Domains in Coding Agents</b><br>
 [[project page]](https://memorytransfer.github.io/) [[paper]](https://arxiv.org/abs/2604.14004) [[proceedings]](https://aclanthology.org/2026.emnlp-main.2666/) [[code]](https://github.com/KangsanKim07/MemoryTransferLearning) <br>
 &#x200B;<span style="color:darkblue">**Kangsan Kim**</span>, Minki Kang, Taeil Kim, Yanlai Yang, Mengye Ren†, Sung Ju Hwang† <br>
-EMNLP 2026 Main
+<span style="color:#475569">EMNLP 2026 Main</span>
 
 - <b>MA-EgoQA: Question Answering over Egocentric Videos from Multiple Embodied Agents</b><br>
 [[project page]](https://ma-egoqa.github.io/) [[paper]](https://arxiv.org/abs/2603.09827) [[code]](https://github.com/KangsanKim07/MA-EgoQA) <br>
@@ -81,33 +81,33 @@ Preprint 2026
 - <b>WorldMM: Dynamic Multimodal Memory Agent for Long Video Reasoning</b> <br>
 [[project page]](https://worldmm.github.io/) [[paper]](https://arxiv.org/abs/2512.02425) [[code]](https://github.com/wgcyeo/WorldMM) <br>
 &#x200B;Woongyeong Yeo\*, <span style="color:darkblue">**Kangsan Kim\***</span>, Jaehong Yoon†, Sung Ju Hwang† <br>
-CVPR 2026 <span style="color:darkred">**Highlight**</span>
+<span style="color:#475569">CVPR 2026</span> <span style="color:darkred">**Highlight**</span>
 
 - <b>HoliSafe: Holistic Safety Benchmarking and Modeling for Vision-Language Model</b> <br>
 [[project page]](https://youngwanlee.github.io/holisafe/) [[paper]](https://www.arxiv.org/abs/2506.04704) [[code]](https://github.com/youngwanLEE/holisafe) <br>
 &#x200B;Youngwan Lee, <span style="color:darkblue">**Kangsan Kim**</span>, Kwanyong Park, Ilchae Jung, Sujin Jang, Seanie Lee, Yong-Ju Lee, Sung Ju Hwang <br>
-CVPR Findings 2026
+<span style="color:#475569">CVPR Findings 2026</span>
 
 - <b>UniversalRAG: Retrieval-Augmented Generation over Corpora of Diverse Modalities and Granularities</b> <br>
 [[project page]](https://universalrag.github.io/) [[paper]](https://arxiv.org/abs/2504.20734) [[proceedings]](https://aclanthology.org/2026.acl-long.177/) [[code]](https://github.com/wgcyeo/UniversalRAG) <br>
 &#x200B;Woongyeong Yeo\*, <span style="color:darkblue">**Kangsan Kim\***</span>, Soyeong Jeong, Jinheon Baek†, Sung Ju Hwang† <br>
-ACL 2026 <span style="color:darkred">**Oral**</span>
+<span style="color:#475569">ACL 2026</span> <span style="color:darkred">**Oral**</span>
 
 - <b>VideoRAG: Retrieval-Augmented Generation over Video Corpus</b> <br>
 [[paper]](https://arxiv.org/abs/2501.05874) [[proceedings]](https://aclanthology.org/2025.findings-acl.1096/) [[poster]](assets/poster/VideoRAG.pdf) [[code]](https://github.com/starsuzi/VideoRAG) <br>
 &#x200B;Soyeong Jeong\*, <span style="color:darkblue">**Kangsan Kim\***</span>, Jinheon Baek\*, Sung Ju Hwang <br>
-ACL Findings 2025
+<span style="color:#475569">ACL Findings 2025</span>
 
 - <b>VideoICL: Confidence-based Iterative In-context Learning for Out-of-Distribution Video Understanding</b> <br>
 [[paper]](https://arxiv.org/abs/2412.02186) [[poster]](https://drive.google.com/file/d/1bSE0MZVCmNDr8i_FSfOsGmgKpLCaS9Kf/view?usp=sharing) [[code]](https://github.com/KangsanKim07/VideoICL) <br>
 &#x200B;<span style="color:darkblue">**Kangsan Kim\***</span>, Geon Park\*, Youngwan Lee, Woongyeong Yeo, Sung Ju Hwang <br>
-CVPR 2025
+<span style="color:#475569">CVPR 2025</span>
 
 (*: equal contribution, †: equal advising)
 
 # 💻 Experiences
 - <b>Applied Scientist Intern, [Amazon](https://www.aboutamazon.com/about-us)</b> <br>
-*2026.09 - Current*, Seattle, WA, USA <br>
+*2026.09 - 2026.12*, Seattle, WA, USA <br>
 Mentor: [Jayakrishnan Unnikrishnan](https://www.linkedin.com/in/jayakrishnan-unnikrishnan-86b14162) and [Bhagyashree Puranik](https://www.linkedin.com/in/bhagyashree-puranik-1b1279a1) <br>
 Studying long-video reasoning agents under latency budgets at Amazon Prime Video.
 
