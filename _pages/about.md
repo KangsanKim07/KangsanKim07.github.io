@@ -24,7 +24,9 @@ redirect_from:
 
 I am a Ph.D. student at the Graduate School of AI at KAIST ([MLAI lab](https://www.mlai-kaist.com)), fortunate to be advised by Prof. [Sung Ju Hwang](http://www.sungjuhwang.com). I was an Applied Scientist Intern at Amazon, mentored by [Jayakrishnan Unnikrishnan](https://www.linkedin.com/in/jayakrishnan-unnikrishnan-86b14162) and [Bhagyashree Puranik](https://www.linkedin.com/in/bhagyashree-puranik-1b1279a1). I have also been a visiting scholar at New York University, where I collaborated with Prof. [Mengye Ren](https://mengyeren.com/).
 
-My research focuses on developing autonomous AI agents that can perceive, reason, and act in the real world, spanning coding, computer use, and embodied agents. I have previously worked on building memory in these agents that accumulates from past experience, enabling self-evolution, as well as retrieving knowledge from heterogeneous multimodal sources. Recently, I have also been interested in training agents through reinforcement learning to optimize behavior for specific tasks and objectives.
+- **Self-Evolving Agents.** I study how agents improve through experience by building reusable memories and transferring them across domains and models. (*Memory Transfer Learning, Agent Memory Distillation*)
+- **Agentic Multimodal Reasoning.** I develop methods for retrieving evidence across modalities and reasoning over long videos and multiple egocentric viewpoints. (*UniversalRAG, VideoRAG, WorldMM, MA-EgoQA*)
+- **Adaptive and Budget-Aware Inference.** I study how models and agents adapt to unfamiliar inputs, specialize in new domains, and adjust their reasoning strategies to user-specified time budgets. (*VideoICL, LearnWeak, VideoTBA*)
 
 # 🔥 News
 - *2026.09*: &nbsp;<img src="assets/amazon-logo.png" alt="Amazon" width="20" style="vertical-align: middle;" /> Started my internship at Amazon in Seattle!
